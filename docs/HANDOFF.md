@@ -18,6 +18,10 @@ None of these is a confirmed offer. The page labels the price "Preview price", a
 
 When these are approved, also update the "Are the price and colors final?" answer and the footer note in `src/data/content.json`, and set `priceNote` to `""`.
 
+## Who can see this
+
+The preview page is private to whoever runs it, and nothing is published. The repository itself was public when this was written, so anyone can read these files. To keep the project private, the owner can change that on GitHub under **Settings > General > Danger Zone > Change repository visibility**.
+
 ## Product facts used
 
 These came from the project brief. No product document or photo was supplied to confirm them.

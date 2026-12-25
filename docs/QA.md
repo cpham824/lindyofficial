@@ -17,7 +17,7 @@ Last run: December 25, 2026 (UTC), in a Linux cloud workspace.
 
 ### GitHub Actions
 
-Not verified yet. The workflow in `.github/workflows/checks.yml` runs `npm run check` on Node 24 after each push.
+Verified: [run 51697856108](https://github.com/cpham824/lindyofficial/actions/runs/51697856108) passed on December 25, 2026 for commit `2d0d111`, with Node 24.24.0 and 45 of 45 tests. It ran `npm run check` only, not the browser checks. Later results are under the **Actions** tab.
 
 ## The critical acceptance test
 
