@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "id": "lindy-ring-massager",
+  "title": "Lindy Ring Massager",
+  "description": "A handheld vibrating massager with an open grip and controls on the side.",
+  "currency": "USD",
+  "priceNote": "Preview price",
+  "defaultVariantId": "lavender",
+  "quantityRules": {
+    "min": 1,
+    "max": 10,
+    "step": 1
+  },
+  "fallbackMedia": {
+    "src": "assets/illustrations/no-picture-yet.svg",
+    "alt": "Outline drawing of the Lindy ring. There is no picture in this color yet.",
+    "label": "Outline drawing",
+    "kind": "illustration",
+    "width": 1000,
+    "height": 800,
+    "fit": "contain"
+  },
+  "variants": [
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "swatch": "#b6a7d9",
+      "available": true,
+      "priceMinor": 4900,
+      "media": [
+        {
+          "src": "assets/illustrations/lavender-three-quarter.svg",
+          "alt": "Illustration. Lavender Lindy ring seen from a three-quarter angle, showing the open grip, raised nodes along the top and the controls on one short side.",
+          "label": "Three-quarter view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/lavender-front.svg",
+          "alt": "Illustration. Lavender Lindy ring seen from the front, showing the rounded shape and the wide opening in the middle.",
+          "label": "Front view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/lavender-nodes.svg",
+          "alt": "Illustration. Close view from above of the raised nodes along the top edge of the lavender Lindy ring.",
+          "label": "Raised nodes",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        },
+        {
+          "src": "assets/illustrations/lavender-controls.svg",
+          "alt": "Illustration. Close view of the short side of the lavender Lindy ring, with a small display and buttons.",
+          "label": "Side controls",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        }
+      ]
+    },
+    {
+      "id": "pale-blue",
+      "name": "Pale Blue",
+      "swatch": "#a0bfdb",
+      "available": true,
+      "priceMinor": 4900,
+      "media": [
+        {
+          "src": "assets/illustrations/pale-blue-three-quarter.svg",
+          "alt": "Illustration. Pale Blue Lindy ring seen from a three-quarter angle, showing the open grip, raised nodes along the top and the controls on one short side.",
+          "label": "Three-quarter view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/pale-blue-front.svg",
+          "alt": "Illustration. Pale Blue Lindy ring seen from the front, showing the rounded shape and the wide opening in the middle.",
+          "label": "Front view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/pale-blue-nodes.svg",
+          "alt": "Illustration. Close view from above of the raised nodes along the top edge of the pale blue Lindy ring.",
+          "label": "Raised nodes",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        },
+        {
+          "src": "assets/illustrations/pale-blue-controls.svg",
+          "alt": "Illustration. Close view of the short side of the pale blue Lindy ring, with a small display and buttons.",
+          "label": "Side controls",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        }
+      ]
+    },
+    {
+      "id": "black",
+      "name": "Black",
+      "swatch": "#2c2832",
+      "available": true,
+      "priceMinor": 4900,
+      "media": [
+        {
+          "src": "assets/illustrations/black-three-quarter.svg",
+          "alt": "Illustration. Black Lindy ring seen from a three-quarter angle, showing the open grip, raised nodes along the top and the controls on one short side.",
+          "label": "Three-quarter view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/black-front.svg",
+          "alt": "Illustration. Black Lindy ring seen from the front, showing the rounded shape and the wide opening in the middle.",
+          "label": "Front view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/black-nodes.svg",
+          "alt": "Illustration. Close view from above of the raised nodes along the top edge of the black Lindy ring.",
+          "label": "Raised nodes",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        },
+        {
+          "src": "assets/illustrations/black-controls.svg",
+          "alt": "Illustration. Close view of the short side of the black Lindy ring, with a small display and buttons.",
+          "label": "Side controls",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        }
+      ]
+    },
+    {
+      "id": "peach",
+      "name": "Peach",
+      "swatch": "#e8b09a",
+      "available": true,
+      "priceMinor": 4900,
+      "media": [
+        {
+          "src": "assets/illustrations/peach-three-quarter.svg",
+          "alt": "Illustration. Peach Lindy ring seen from a three-quarter angle, showing the open grip, raised nodes along the top and the controls on one short side.",
+          "label": "Three-quarter view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/peach-front.svg",
+          "alt": "Illustration. Peach Lindy ring seen from the front, showing the rounded shape and the wide opening in the middle.",
+          "label": "Front view",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "contain"
+        },
+        {
+          "src": "assets/illustrations/peach-nodes.svg",
+          "alt": "Illustration. Close view from above of the raised nodes along the top edge of the peach Lindy ring.",
+          "label": "Raised nodes",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        },
+        {
+          "src": "assets/illustrations/peach-controls.svg",
+          "alt": "Illustration. Close view of the short side of the peach Lindy ring, with a small display and buttons.",
+          "label": "Side controls",
+          "kind": "illustration",
+          "width": 1000,
+          "height": 800,
+          "fit": "cover"
+        }
+      ]
+    }
+  ]
+}

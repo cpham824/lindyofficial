@@ -1,0 +1,89 @@
+{
+  "locale": "en-US",
+  "brand": {
+    "name": "Lindy",
+    "logo": null
+  },
+  "meta": {
+    "title": "Lindy Ring Massager | Preview",
+    "description": "Preview of the Lindy Ring Massager, a handheld vibrating massager with an open grip and controls on the side."
+  },
+  "features": {
+    "stickyAddToCart": true,
+    "enlargedView": true
+  },
+  "notices": {
+    "purchase": "Preview only. Orders are unavailable.",
+    "checkout": "Checkout is unavailable in this preview."
+  },
+  "campaignLine": {
+    "show": true,
+    "text": "Take comfort into your own hands."
+  },
+  "sections": {
+    "story": {
+      "show": true,
+      "heading": "A closer look at the grip",
+      "body": "The open center gives your fingers room to wrap around the handle. The controls sit along the side.",
+      "media": {
+        "src": "assets/illustrations/lavender-grip.svg",
+        "alt": "Illustration. A hand holding the lavender Lindy ring, with four fingers through the opening and the thumb beside the controls.",
+        "label": "Shown in Lavender",
+        "kind": "illustration",
+        "width": 1000,
+        "height": 1000
+      }
+    },
+    "lifestyle": {
+      "show": false,
+      "heading": "A little time to yourself",
+      "body": "Settle into your favorite chair. Keep Lindy nearby for the next time you feel like a massage.",
+      "media": null
+    },
+    "questions": {
+      "show": true,
+      "heading": "Product questions",
+      "items": [
+        {
+          "question": "How big is it?",
+          "answer": "Lindy is palm-sized, with a large opening in the middle for your fingers."
+        },
+        {
+          "question": "What are the raised points along the top?",
+          "answer": "Those are the massage nodes. They run along the top edge of the ring."
+        },
+        {
+          "question": "Where are the controls?",
+          "answer": "They sit on one of the short sides of the ring, beside the opening."
+        },
+        {
+          "question": "Are the price and colors final?",
+          "answer": "Not yet. The price, colors and illustrations on this page are examples for the preview."
+        },
+        {
+          "question": "What comes in the box?",
+          "answer": ""
+        },
+        {
+          "question": "How do I clean it?",
+          "answer": ""
+        },
+        {
+          "question": "How should I use it?",
+          "answer": ""
+        }
+      ]
+    },
+    "closing": {
+      "show": true
+    }
+  },
+  "policies": {
+    "shipping": "",
+    "returns": ""
+  },
+  "footer": {
+    "note": "Private preview with sample prices and colors.",
+    "links": []
+  }
+}

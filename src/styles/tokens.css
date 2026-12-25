@@ -1,0 +1,69 @@
+/* Colors, type and spacing for the whole site. Change the look here first.
+   `npm run check` fails if a color change makes text hard to read. */
+
+@font-face {
+  font-family: 'Zen Maru Gothic';
+  src: url('../assets/fonts/zen-maru-gothic-latin-500-normal.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('../assets/fonts/figtree-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  /* Palette */
+  --color-page: #fffcf8;
+  --color-surface: #ffffff;
+  --color-tint: #f2eff8;
+  --color-tint-warm: #fbf4ef;
+  --color-text: #24212c;
+  --color-text-soft: #595360;
+  --color-action: #392c50;
+  --color-action-hover: #4a3a66;
+  --color-action-press: #2a203c;
+  --color-on-action: #ffffff;
+  --color-off: #e6e1ec;
+  --color-line: #e7e1ea;
+  --color-control: #8b8299;
+  --color-problem: #8a2846;
+  --color-veil: rgb(36 33 44 / 0.38);
+  /* Behind labels and buttons that sit on a picture, so they show on dark photos too. */
+  --color-over-picture: rgb(255 255 255 / 0.86);
+
+  /* Type */
+  --font-heading:
+    'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Arial Rounded MT Bold', ui-rounded, system-ui, sans-serif;
+  --font-body: 'Figtree', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --text-small: 0.9375rem;
+  --text-body: 1.0625rem;
+  --text-price: 1.375rem;
+  --text-h1: clamp(1.625rem, 1.22rem + 1.8vw, 2.625rem);
+  --text-h2: clamp(1.5rem, 1.28rem + 0.95vw, 2.125rem);
+
+  /* Space and shape */
+  --gutter: clamp(1rem, 4.4vw, 2.5rem);
+  --section: clamp(4rem, 9vw, 7.5rem);
+  --page-width: 73.75rem;
+  --radius-frame: 1.75rem;
+  --radius-panel: 2.25rem;
+  --radius-control: 0.875rem;
+  --control-height: 3rem;
+  --button-height: 3.25rem;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 0.8, 0.3, 1);
+  --quick: 160ms;
+  --slide: 280ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --quick: 0ms;
+    --slide: 0ms;
+  }
+}

@@ -1,0 +1,233 @@
+/* Header */
+
+.site-header__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3.5rem;
+}
+
+.wordmark {
+  font-family: var(--font-heading);
+  font-size: 1.625rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.005em;
+}
+
+.wordmark img {
+  width: auto;
+  height: 1.75rem;
+}
+
+.wordmark--small {
+  font-size: 1.25rem;
+}
+
+/* Product: one column on a phone, two on a wide screen. */
+
+.product {
+  display: grid;
+  gap: 0.75rem;
+  padding-top: 0.25rem;
+  scroll-margin-top: 1rem;
+}
+
+.product__buy {
+  display: grid;
+  gap: 0.625rem;
+  min-width: 0;
+}
+
+.product__description {
+  max-width: 40rem;
+  color: var(--color-text-soft);
+  line-height: 1.45;
+}
+
+.gallery {
+  --frame-width: calc(100vw - 2 * var(--gutter));
+  /* Fills the space left after the text and controls, so the button stays in
+     view on short phones. It never drops below a useful size. */
+  --frame-height: clamp(13rem, 100svh - 30.5rem, var(--frame-width) * 0.8);
+  min-width: 0;
+}
+
+/* Story */
+
+.story,
+.lifestyle,
+.questions {
+  margin-top: var(--section);
+}
+
+.story__panel {
+  position: relative;
+  display: grid;
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+  background: var(--color-tint);
+}
+
+.story__text {
+  display: grid;
+  align-content: center;
+  gap: 1rem;
+  padding: 2.25rem 1.5rem 0.5rem;
+}
+
+.story__text p {
+  max-width: 30rem;
+  color: var(--color-text-soft);
+}
+
+.story__figure {
+  display: grid;
+}
+
+.story__figure img {
+  width: min(100%, 30rem);
+  margin-inline: auto;
+}
+
+.story__figure figcaption {
+  order: -1;
+  padding: 0.25rem 1.5rem 1rem;
+  color: var(--color-text-soft);
+  font-size: var(--text-small);
+}
+
+.lifestyle {
+  display: grid;
+  gap: 1rem;
+}
+
+.lifestyle img {
+  width: 100%;
+  border-radius: var(--radius-panel);
+}
+
+.lifestyle p {
+  max-width: 36rem;
+  color: var(--color-text-soft);
+}
+
+/* Questions */
+
+.questions {
+  display: grid;
+  gap: 1.25rem;
+}
+
+/* Closing and footer */
+
+.closing {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  padding-block: var(--section);
+  text-align: center;
+}
+
+.closing__line {
+  font-family: var(--font-heading);
+  font-size: var(--text-h2);
+  font-weight: 500;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.site-footer {
+  border-top: 1px solid var(--color-line);
+  color: var(--color-text-soft);
+  font-size: var(--text-small);
+}
+
+.site-footer__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding-block: 1.75rem calc(1.75rem + env(safe-area-inset-bottom));
+}
+
+.site-footer .wordmark {
+  color: var(--color-text);
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+@media (min-width: 40rem) and (max-width: 55.99rem) {
+  .gallery {
+    --frame-height: clamp(18rem, 100svh - 28rem, 34rem);
+  }
+}
+
+@media (min-width: 56rem) {
+  .site-header__row {
+    min-height: 4.75rem;
+  }
+
+  .product {
+    grid-template-columns: minmax(0, 55fr) minmax(0, 45fr);
+    grid-template-rows: auto 1fr;
+    gap: 0 clamp(2.5rem, 5.5vw, 4.5rem);
+    padding-top: 0.5rem;
+  }
+
+  .gallery {
+    --frame-height: clamp(24rem, 100svh - 13.5rem, 34rem);
+    grid-row: 1 / span 2;
+  }
+
+  .product__title {
+    grid-column: 2;
+    padding-top: clamp(0.5rem, 5svh, 3.5rem);
+  }
+
+  .product__buy {
+    grid-column: 2;
+    align-content: start;
+    gap: 1.5rem;
+    padding-top: 1rem;
+  }
+
+  .product__description {
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+
+  .story__panel {
+    grid-template-columns: minmax(0, 45fr) minmax(0, 55fr);
+  }
+
+  .story__text {
+    padding: 3rem 0 3rem clamp(2.5rem, 6vw, 5rem);
+  }
+
+  .story__figure img {
+    width: min(100%, 35rem);
+    padding-top: 1.5rem;
+  }
+
+  .story__figure figcaption {
+    position: absolute;
+    bottom: 2rem;
+    left: clamp(2.5rem, 6vw, 5rem);
+    padding: 0;
+  }
+
+  .questions {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 2.5rem;
+  }
+
+  .questions h2 {
+    padding-top: 0.875rem;
+  }
+}

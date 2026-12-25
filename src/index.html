@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="{{lang}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Only files from this site may load, and no form may be sent anywhere. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="{{themeColor}}" />
+    <title>{{meta.title}}</title>
+    <meta name="description" content="{{meta.description}}" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="assets/fonts/zen-maru-gothic-latin-500-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+    <noscript><link rel="stylesheet" href="styles/noscript.css" /></noscript>
+    <script type="module" src="scripts/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#product">Skip to the product</a>
+
+    <header class="site-header">
+      <div class="wrap site-header__row">
+        <p class="wordmark">{{{wordmark}}}</p>
+        <button type="button" class="cart-button" data-open-cart aria-haspopup="dialog" data-wait disabled>
+          Cart <span class="cart-button__count" data-cart-count></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="product wrap" id="product" aria-labelledby="product-title">
+        <h1 class="product__title" id="product-title">{{product.title}}</h1>
+
+        <div class="gallery" data-gallery>
+          <div class="gallery__frame">
+            <ul class="gallery__track" data-track role="list" tabindex="0" aria-label="Product pictures">
+              {{{slides}}}
+            </ul>
+            <p class="gallery__note" data-note{{{noteHidden}}}>{{note}}</p>
+            <p class="gallery__position" data-position aria-live="polite" {{{manyHidden}}}>1 of {{pictureCount}}</p>
+            <button
+              type="button"
+              class="round-button gallery__previous"
+              data-previous
+              aria-label="Previous picture"
+              data-wait
+              disabled{{{manyHidden}}}
+            >
+              {{{icons.previous}}}
+            </button>
+            <button
+              type="button"
+              class="round-button gallery__next"
+              data-next
+              aria-label="Next picture"
+              data-wait
+              disabled{{{manyHidden}}}
+            >
+              {{{icons.next}}}
+            </button>
+            <button
+              type="button"
+              class="round-button gallery__enlarge"
+              data-enlarge
+              aria-label="Enlarge picture"
+              aria-haspopup="dialog"
+              data-wait
+              disabled
+            >
+              {{{icons.enlarge}}}
+            </button>
+          </div>
+          <ul class="gallery__thumbs" data-thumbs role="list" {{{manyHidden}}}>
+            {{{thumbs}}}
+          </ul>
+        </div>
+
+        <div class="product__buy">
+          <p class="product__description">{{product.description}}</p>
+          <form class="buy" id="buy" novalidate autocomplete="off">
+            <p class="buy__price">
+              <span class="buy__amount" data-price>{{price}}</span>
+              <span class="buy__price-note">{{product.priceNote}}</span>
+            </p>
+
+            <div class="buy__row buy__row--color">
+              <p class="buy__label" id="color-label">
+                Color <span class="buy__choice" data-color-name>{{variant.name}}</span>
+              </p>
+              {{#hasChoices}}
+              <div class="swatches" role="radiogroup" aria-labelledby="color-label">{{{colorOptions}}}</div>
+              {{/hasChoices}}
+            </div>
+
+            <div class="unavailable" data-availability-note role="status" hidden></div>
+
+            <div class="buy__row buy__row--quantity">
+              <label class="buy__label" for="quantity">Quantity</label>
+              {{{quantityStepper}}}
+            </div>
+
+            <p class="message" id="buy-message" data-buy-message role="alert"></p>
+            <button type="submit" class="button" data-submit data-wait disabled>Add to cart</button>
+            <p class="buy__notice">{{notices.purchase}}</p>
+          </form>
+          <noscript
+            ><p class="no-script">
+              This page needs JavaScript to choose a color and try the cart. {{colorSentence}}
+            </p></noscript
+          >
+        </div>
+      </section>
+      {{#story}}
+      <section class="story wrap" aria-labelledby="story-title">
+        <div class="story__panel">
+          <div class="story__text">
+            <h2 id="story-title">{{sections.story.heading}}</h2>
+            <p>{{sections.story.body}}</p>
+          </div>
+          <figure class="story__figure">
+            {{{storyPicture}}}
+            <figcaption>{{storyCaption}}</figcaption>
+          </figure>
+        </div>
+      </section>
+      {{/story}}{{#lifestyle}}
+      <section class="lifestyle wrap" aria-labelledby="lifestyle-title">
+        {{{lifestylePicture}}}
+        <h2 id="lifestyle-title">{{sections.lifestyle.heading}}</h2>
+        <p>{{sections.lifestyle.body}}</p>
+      </section>
+      {{/lifestyle}}{{#questions}}
+      <section class="questions wrap" aria-labelledby="questions-title">
+        <h2 id="questions-title">{{sections.questions.heading}}</h2>
+        <div class="questions__list">{{{questionRows}}}</div>
+      </section>
+      {{/questions}}{{#closing}}
+      <section class="closing wrap" aria-label="Back to the product">
+        {{#campaign}}
+        <p class="closing__line">{{campaignLine.text}}</p>
+        {{/campaign}}
+        <a class="text-link" href="#product" data-choose>{{closingLink}}</a>
+      </section>
+      {{/closing}}
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__row">
+        <p class="wordmark wordmark--small">{{brand.name}}</p>
+        {{{footerLinks}}}
+        <p>{{footer.note}}</p>
+      </div>
+    </footer>
+
+    <section class="sticky-bar" data-sticky aria-label="Your selection" hidden inert>
+      <p class="sticky-bar__summary">
+        <span data-sticky-summary></span> <span class="sticky-bar__price" data-sticky-price></span>
+      </p>
+      <button type="submit" form="buy" class="button sticky-bar__button" data-submit data-wait disabled>
+        Add to cart
+      </button>
+    </section>
+
+    <dialog class="cart" data-cart aria-labelledby="cart-title">
+      <div class="cart__header">
+        <h2 class="cart__title" id="cart-title" data-cart-title tabindex="-1">Cart</h2>
+        <button type="button" class="round-button" data-close aria-label="Close cart">{{{icons.close}}}</button>
+      </div>
+      <div class="cart__body">
+        <div class="cart__notes" data-cart-notes role="status" hidden></div>
+        <ul class="cart__lines" data-cart-lines role="list" hidden></ul>
+        <p class="cart__empty" data-cart-empty>Your cart is empty.</p>
+      </div>
+      <div class="cart__footer">
+        <div data-cart-summary hidden>
+          <p class="cart__subtotal"><span>Subtotal</span> <span data-subtotal></span></p>
+          <p class="cart__price-note">{{product.priceNote}}</p>
+        </div>
+        <button type="button" class="button" data-keep-shopping>Keep shopping</button>
+        <p class="cart__checkout" data-checkout-note>{{notices.checkout}}</p>
+      </div>
+      <p class="visually-hidden" data-cart-live role="status"></p>
+    </dialog>
+
+    <dialog class="viewer" data-viewer aria-labelledby="viewer-title">
+      <div class="viewer__header">
+        <p class="viewer__title" id="viewer-title" data-viewer-title>Enlarged picture</p>
+        <button type="button" class="round-button" data-close aria-label="Close picture">{{{icons.close}}}</button>
+      </div>
+      <div class="viewer__stage">{{{viewerPicture}}}</div>
+      <div class="viewer__footer">
+        <button type="button" class="round-button" data-viewer-previous aria-label="Previous picture">
+          {{{icons.previous}}}
+        </button>
+        <p data-viewer-note aria-live="polite"></p>
+        <button type="button" class="round-button" data-viewer-next aria-label="Next picture">{{{icons.next}}}</button>
+      </div>
+    </dialog>
+
+    <script type="application/json" id="page-data">
+      {{{pageData}}}
+    </script>
+  </body>
+</html>

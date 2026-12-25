@@ -1,0 +1,19 @@
+/* Loaded only when JavaScript is off. Controls that would do nothing are
+   removed, and the pictures, price and text stay. */
+
+.cart-button,
+.swatches,
+.buy__row--quantity,
+.buy .button,
+.gallery__previous,
+.gallery__next,
+.gallery__enlarge,
+.gallery__thumbs,
+.gallery__position,
+.sticky-bar {
+  display: none;
+}
+
+.gallery__track {
+  scrollbar-width: auto;
+}
